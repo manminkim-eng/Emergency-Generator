@@ -10,6 +10,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from manual_engine import fig, T, render, B, MARKS
 
 VER, REL, DATE = 'Ver-6.1', 'v6.1.7', '2026-11-24'
+TOOL = 'v6.1.15'   # 대상 프로그램 판(2026-12-14) — 위 값은 본문 · 변경 내역의 화면 대응 판
 PDF = '비상발전기용량산정계산서_사용자매뉴얼_Ver-6.1.pdf'
 APP_URL = 'https://manminkim-eng.github.io/Emergency-Generator/'
 APP = '비상발전기 용량 산정 계산서'
@@ -63,7 +64,7 @@ S_ = []
 S_.append(f"""{EXTRA_CSS}<section class="ch" id="ch0"><h2><span class="n">00</span>이 매뉴얼에 대하여</h2>
 <p class="lead">{APP}는 옥내소화전 · 스프링클러 · 제연설비의 전동기 부하와 그 밖의 소방부하로 소방용 비상발전기의 필요 용량(kVA)을 예비전원설비 설계기준(KDS 32 20 20) 식 (4.1-1)로 산정하고, 설비별 비상전원 작동시간을 판정해 A4 계산서로 정리하는 웹도구입니다. 발전기 용량의 주 근거는 KDS 32 20 20과 NFPC 103 제12조제3항제7호 · NFTC 103 2.9.3.7 · 2.9.3.8이며, NFTC / NFPC 602(비상전원수전설비)는 비상전원을 수전설비로 할 때의 참고 기준입니다(v6.1.7).</p>
 {K(T([
- ['대상 프로그램', f'{APP} <b>MANMIN {VER}</b>({REL})'],
+ ['대상 프로그램', f'{APP} <b>MANMIN {VER}</b>({TOOL})'],
  ['접속 주소', f'<a href="{APP_URL}" target="_blank" rel="noopener">manminkim-eng.github.io/Emergency-Generator</a>'],
  ['매뉴얼 판', f'<b>{VER}</b> (화면 표기와 같은 판 번호) · 초판 2026-11-12 · {REL} 대응 개정 {DATE} · 작성 김만민 건축사(㈜대성건축사사무소)'],
  ['내려받기', f'<a href="{PDF}" download>PDF(A4)</a> · <a href="../index.html">계산서 열기</a>'],
